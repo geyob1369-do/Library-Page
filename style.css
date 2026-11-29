@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+.form_and_cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+
+    height: 100vh;
+    
+
+}
+
+:root{
+    --font-size:1.2rem
+}
+
+.my-form{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 30px;
+    border: 1px solid #ccc;
+    height: 699px;
+    background-color: aqua;
+    margin: 20px 0 0 50px;
+    border-radius: 20px;
+    
+  
+    
+}
+ .card-container{
+    display: grid;
+    grid-template-columns: 300px 300px;
+    grid-auto-rows: auto ;
+   
+    gap: 20px;
+    overflow-wrap: break-word; 
+
+
+
+} 
+
+input,select,button{
+    height:40px;
+    outline: none;
+    border-radius: 5px;
+    font-size:1.5em ;
+    border:solid 2px rgb(152, 140, 164);
+
+}
+button,select{
+    background-color: aquamarine;
+    font-size: 20px;
+}
+button:hover{
+    color: white;
+    background-color: black;
+}
+option{
+    background: #966e6e;
+}
+label{
+    font-size: var(--font-size);
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.box_card{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(157, 215, 217);
+  
+    font-size: 19px;
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 25px;
+    
+}
+.readBtn{
+    width: auto;
+    height:auto;
+    padding: 5px;
+}
