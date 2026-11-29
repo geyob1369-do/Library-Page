@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<body>
+   <div class="form_and_cards">
+
+    <form  method="post" class="my-form">
+
+        <h2>Add Library Info</h2>
+        
+             <label for="book-title">Book title:</label>
+             <input type="text" id="book-title" name="book title" required>
+             
+             <label for="author-name">Author:</label>
+             <input type="text" id="author-name" name="author" required>
+             
+             <label for="page-number">Pages:</label>
+             <input type="number" id="page-number" name="page" required>
+
+             <label for="have-read">is it read?</label>
+             <select name="have-read" id="have-read">
+            <option value="true">have read</option>
+            <option value="false">Haven't read</option>
+        </select>
+
+        <button type="submit">Add to the library</button>
+
+             
+        
+
+    </form>
+
+    <div class="card-container">
+
+    </div>
+
+   </div>
+
+   <script src="script.js"></script>
+    
+</body>
+</html>
