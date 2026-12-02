@@ -21,12 +21,9 @@ form.addEventListener('submit', (event)=>{
   
     addBookToAnArray(values)
     renderBooks()
+    
     form.reset() // reset the form right after submitting
-
-   
-
-   
-})
+    })
 
 const myLibrary = [];// for storing book object
  
@@ -47,36 +44,40 @@ function renderBooks() {
         const bookPageNum = document.createElement("div")
         const bookHaveRead = document.createElement("div")
         const readBtn = document.createElement('button')//changes the value of book.haveRead
+        const deleteCardBtn = document.createElement('button')
        
         
         bookTitle.textContent = `${book.title}`
         bookAuthor.textContent = `Name of Author - ${book.author}`
         bookPageNum.textContent = `Number of Pages - ${book.pages}` 
         bookHaveRead.textContent = ` is it read: ${book.haveRead ? 'yes':"no"}`
+        deleteCardBtn.textContent = 'delete Book'
 
-        readBtn.addEventListener('click',()=>{
+    readBtn.addEventListener('click',()=>{
        book.haveRead = !book.haveRead;
        renderBooks()
-
+    })
+        deleteCardBtn.addEventListener("click",()=>{
+            const index = myLibrary.indexOf(book);
+            if (index !== -1) {
+                myLibrary.splice(index, 1);
+            }
+            renderBooks();
         })
         readBtn.textContent='is it read'
         readBtn.classList.add('readBtn')
-
+        
         bookBesideTitle.appendChild(bookAuthor)
         bookBesideTitle.appendChild(bookPageNum)
         bookBesideTitle.appendChild(bookHaveRead)
         bookBesideTitle.appendChild(readBtn)
-       
-
-        
-
+        bookBesideTitle.appendChild(deleteCardBtn)
         bookElement.appendChild(bookTitle)
-
         bookElement.appendChild(bookBesideTitle)
+
+        bookBesideTitle.classList.add("box_card_info")
         bookElement.classList.add('box_card')
-
-       
-
+        
         output.appendChild(bookElement)
     })
     
