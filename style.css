@@ -9,6 +9,7 @@
 .form_and_cards{
     display: grid;
     grid-template-columns: 1fr 1fr;
+   
     gap: 90px;
 
     height: 100vh;
@@ -39,7 +40,7 @@
  .card-container{
     display: grid;
     grid-template-columns: 300px 300px;
-    grid-auto-rows: auto ;
+    grid-auto-rows: 400px  ;
    
     gap: 20px;
     overflow-wrap: break-word; 
@@ -80,7 +81,17 @@ label{
     padding: 40px;
     border-radius: 12px;
     margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
     
+}
+
+.box_card_info{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-weight: 900;
 }
 .readBtn{
     width: auto;
